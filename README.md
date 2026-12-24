@@ -228,6 +228,7 @@ All Solved Leetcode question
 | [0509-fibonacci-number](https://github.com/Ankurkumar8527/Leetcode/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/Ankurkumar8527/Leetcode/tree/master/0523-continuous-subarray-sum) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ankurkumar8527/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0633-sum-of-square-numbers](https://github.com/Ankurkumar8527/Leetcode/tree/master/0633-sum-of-square-numbers) |
 | [0728-self-dividing-numbers](https://github.com/Ankurkumar8527/Leetcode/tree/master/0728-self-dividing-numbers) |
 | [0781-rabbits-in-forest](https://github.com/Ankurkumar8527/Leetcode/tree/master/0781-rabbits-in-forest) |
 | [0877-stone-game](https://github.com/Ankurkumar8527/Leetcode/tree/master/0877-stone-game) |
@@ -357,6 +358,7 @@ All Solved Leetcode question
 | [0392-is-subsequence](https://github.com/Ankurkumar8527/Leetcode/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/Ankurkumar8527/Leetcode/tree/master/0443-string-compression) |
 | [0455-assign-cookies](https://github.com/Ankurkumar8527/Leetcode/tree/master/0455-assign-cookies) |
+| [0633-sum-of-square-numbers](https://github.com/Ankurkumar8527/Leetcode/tree/master/0633-sum-of-square-numbers) |
 | [0680-valid-palindrome-ii](https://github.com/Ankurkumar8527/Leetcode/tree/master/0680-valid-palindrome-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/Ankurkumar8527/Leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/Ankurkumar8527/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
@@ -570,6 +572,7 @@ All Solved Leetcode question
 | [0240-search-a-2d-matrix-ii](https://github.com/Ankurkumar8527/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Ankurkumar8527/Leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Ankurkumar8527/Leetcode/tree/master/0287-find-the-duplicate-number) |
+| [0633-sum-of-square-numbers](https://github.com/Ankurkumar8527/Leetcode/tree/master/0633-sum-of-square-numbers) |
 | [0704-binary-search](https://github.com/Ankurkumar8527/Leetcode/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/Ankurkumar8527/Leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Ankurkumar8527/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
