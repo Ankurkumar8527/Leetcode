@@ -1,13 +1,14 @@
 class Solution {
     public long[] findPrefixScore(int[] nums) {
         int n = nums.length;
-        long[] ans = new long[n];
+        long[] conver = new long[n];
         int max = 0;
         for(int i=0;i<n;i++){
             max = Math.max(max,nums[i]);
-            ans[i]=nums[i]+max;
+            conver[i]=nums[i]+max;
+            if(i>0) conver[i]+=conver[i-1];
         }
-        for(int i=1;i<n;i++) ans[i]+=ans[i-1];
-        return ans;
+        
+        return conver;
     }
 }
