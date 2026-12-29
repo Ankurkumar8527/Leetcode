@@ -3,13 +3,14 @@ class Solution {
         // Brute Force 
         int n = nums.length;
         int c = 0;
+        int sum = 0;
+        HashMap<Integer,Integer> map = new HashMap<>();
+
         for(int i=0;i<n;i++){
-            int sum = nums[i];
-            for(int j=i+1;j<n;j++){
-                if(sum==k) c++;
-                sum+=nums[j];
-            }
+            sum+=nums[i];
             if(sum==k) c++;
+            if(map.containsKey(sum-k)) c+=map.get(sum-k);
+            map.put(sum,map.getOrDefault(sum,0)+1);
         }
         return c;
     }
