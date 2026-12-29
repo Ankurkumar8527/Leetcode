@@ -1,18 +1,16 @@
 class Solution {
     public int subarraySum(int[] nums, int k) {
+        // Brute Force 
         int n = nums.length;
-        int count = 0;
-        HashMap<Integer,Integer> map = new HashMap<>();
-        for(int i=1;i<n;i++){
-            nums[i]+=nums[i-1];
-        }
+        int c = 0;
         for(int i=0;i<n;i++){
-            if(nums[i]==k)  count++;
-            if(map.containsKey(nums[i]-k))  count+=map.get(nums[i]-k);
-            if(!map.containsKey(nums[i])) map.put(nums[i],1);
-            else map.put(nums[i],map.get(nums[i])+1);
-            
+            int sum = nums[i];
+            for(int j=i+1;j<n;j++){
+                if(sum==k) c++;
+                sum+=nums[j];
+            }
+            if(sum==k) c++;
         }
-        return count;
+        return c;
     }
 }
