@@ -1,19 +1,19 @@
 class Solution {
     public int numSubarrayProductLessThanK(int[] nums, int k) {
         int n = nums.length;
-        int i=0,j=0,count=0;
-        int prod = 1;
+        int i = 0;
+        // int j = 0;
+        int p = 1;
+        int c = 0;
+        if(k<=1) return 0;
 
-    // Sliding Window
-        while(i<n && j<n){
-           prod*=nums[j];
-           while(prod>=k){
-                prod/=nums[i++];
-           }
-           count+=j-i+1;
-           j++;
+        for(int j=0;j<n;j++){
+            p*=nums[j];
+            while(i<=j && p>=k){
+                p/=nums[i++];
+            }
+            c+=(j-i+1);
         }
-        
-        return count;
+        return c;
     }
 }
