@@ -968,4 +968,8 @@ All Solved Leetcode question
 |  |
 | ------- |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/Ankurkumar8527/Leetcode/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Ankurkumar8527/Leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
