@@ -1,31 +1,30 @@
 class Solution {
     public int maxSatisfied(int[] customers, int[] grumpy, int minutes) {
         int n = customers.length;
-        int i = 0,j=minutes-1,a=0,b=j;
-        int unsatified = 0;
-        int maxUsatified = 0;
-        for( i=0;i<=j;i++){
-            if(grumpy[i]==1) unsatified+=customers[i];
+        int i = 0,j = 0,sum = 0,ans=0,idx = 0,c1 = 0,c2=0;
+        while(j<minutes){
+            if(grumpy[j]==1) sum+=customers[j];
+            j++;
         }
-        i=0;
-        while(i<n && j<n){
-            if(unsatified>maxUsatified){
-                a=i;
-                b=j;
-                maxUsatified=unsatified;
+        j--;
+        while(j<n){
+            if(sum>ans){
+                ans = sum;
+                c1 = i;
+                c2 = j;
             }
             i++;
             j++;
-            if(j<n && grumpy[j]==1) unsatified+=customers[j];
-            if(grumpy[i-1]==1) unsatified-=customers[i-1];
+            if(j<n && grumpy[j]==1) sum+=customers[j];
+            if(grumpy[i-1]==1) sum-=customers[i-1];
         }
-        for(int x=a;x<=b;x++){
-            grumpy[x]=0;
+
+        for(int k=c1;k<=c2;k++){
+            grumpy[k]=0;
         }
-        
-        int ans = 0;
-        for(i=0;i<n;i++){
-            if(grumpy[i]==0) ans+=customers[i];
+        ans = 0;
+        for(int k=0;k<n;k++){
+            if(grumpy[k]==0) ans+=customers[k];
         }
         return ans;
     }
