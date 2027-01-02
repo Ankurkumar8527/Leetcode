@@ -7,7 +7,7 @@ class Solution {
         int maxlen = 0;
         while(i<n && j<n){
            if(nums[j]==0) flip++;
-           if(flip>k){
+           while(flip>k){
             maxlen = Math.max(maxlen,j-i);
             if(nums[i]==0) flip--;
             i++;
