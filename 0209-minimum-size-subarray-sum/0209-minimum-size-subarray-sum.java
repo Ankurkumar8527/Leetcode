@@ -17,7 +17,6 @@ class Solution {
                 i++;
             }
         }
-        // len = Math.min(len,j-i+1);
         return len;
     }
 }
